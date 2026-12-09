@@ -21361,7 +21361,7 @@ function draw(category = "") {
       <h3>${escapeHtml(project.title)}</h3>
       <p class="muted">${escapeHtml(project.summary)}</p>
       <div class="tags">${tags(project)}</div>
-      <button class="btn" data-open="${escapeHtml(project.id)}">\u67E5\u770B\u4F5C\u54C1</button>
+      <button class="btn" data-open="${escapeHtml(project.id)}">${Object.hasOwn(demoLabels, project.demo_key) ? "查看作品・互動體驗" : "查看作品"}</button>
     </article>`).join("");
   workStatus.textContent = items.length ? "" : "\u76EE\u524D\u6C92\u6709\u53EF\u986F\u793A\u7684\u4F5C\u54C1\u3002";
 }
@@ -21412,6 +21412,7 @@ function renderProject(project, destination, heading = "h2") {
         <a class="btn" href="https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/ccd=6heI2T/record?r1=1&amp;h1=0" target="_blank" rel="noopener noreferrer">\u524D\u5F80\u535A\u78A9\u58EB\u8AD6\u6587\u7DB2\u770B\u5168\u6587</a>
       </section>` : ""}
     <div class="case-section">${renderBody(project.body)}</div>
+    ${demo ? `<h3 class="interactive-lab-title">互動實驗室（Interactive Lab）</h3>` : ""}
     ${demo === "msc" ? thesis() : demo ? renderLab(demo) : ""}
     <div class="evidence"></div>`;
   if (demo) setup(demo);
