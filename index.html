@@ -63,6 +63,38 @@ a.btn:focus-visible,button:focus-visible{outline:3px solid #a991b0;outline-offse
 @media(max-width:720px){.hero{gap:24px}.jacy-portrait img{max-height:300px}.jacy-work-banner.ready{grid-template-columns:1fr}.jacy-work-banner img{max-height:190px}.jacy-contact-visual.ready{grid-template-columns:1fr}.jacy-studio-image{max-width:260px}.jacy-skill-icon{width:46px;height:46px}}
 @media(prefers-reduced-motion:reduce){.project{transition:none}.project:hover{transform:none}}
 @media print{.jacy-portrait,.jacy-work-banner,.jacy-studio-image,.jacy-skill-icon{display:none!important}}
+</style><style id="jacyDesignV2">
+:root{--bg:#fbf8f4;--ink:#392d2c;--muted:#71635e;--accent:#775345;--line:#e8ddd6;--sand:#f3e6da;--plum:#725c80}
+body{background:radial-gradient(ellipse at 95% 0%,#eee3f04d,transparent 40%),var(--bg)}
+header{backdrop-filter:blur(14px);background:#fbf8f4ee}
+nav{min-height:66px}.logo{font-family:Georgia,serif;font-size:23px;letter-spacing:-.03em}.sheet-nav a{padding:7px 15px;border-radius:999px}.sheet-nav a[aria-current=page]{background:#eee2ee;color:#5e4869;text-decoration:none}
+main>section{padding:54px 0}main>section>h2,main>section>.eyebrow+h2{font-family:Georgia,"Noto Serif TC",serif}
+.hero{min-height:0;padding:52px 0}.hero>div:first-child{padding:20px 0}.hero h1{font-size:clamp(42px,6vw,84px)}
+.jacy-portrait{border:0;box-shadow:inset 0 0 0 1px #e8dce8;background:radial-gradient(ellipse,#eddee9,#f8eee4 70%)}
+.jacy-portrait img{max-height:340px}.jacy-hero-side .hero-art{background:#fffaf6}
+.studio-pagehead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);align-items:center;gap:24px;padding:clamp(22px,4vw,44px);background:linear-gradient(110deg,#f4e4d5,#efe4f1);border:1px solid #e3d4dd;border-radius:26px;margin:0 0 32px;overflow:hidden}
+.studio-pagehead h2{font-size:clamp(28px,4vw,47px);margin:10px 0;letter-spacing:-.04em}.studio-pagehead p{color:var(--muted);margin:0;max-width:36em}.studio-pagehead img{width:100%;max-height:265px;object-fit:contain;display:block}.studio-pagehead .eyebrow{color:var(--plum)}
+#work>.jacy-work-banner{display:none!important}#work>h2{font-size:24px;margin-top:32px}
+#work>.project{display:grid;grid-template-columns:1fr;position:relative;background:#fffdfa;border-color:#d9c5da;border-left:5px solid #a991b0}
+#projects{gap:24px}.project{border-radius:21px;padding:24px;box-shadow:0 5px 18px #543c2e08;overflow:hidden}
+.project h3{font-size:21px;line-height:1.45}.project .eyebrow{color:var(--plum);font-size:11px}.project .tags{margin:12px 0 20px}.tag{background:#f2e9f0;color:#644d70;border-radius:999px;padding:4px 10px}
+.studio-cover{width:calc(100% + 48px);margin:-24px -24px 22px;min-height:154px;display:flex;align-items:center;justify-content:space-between;padding:22px 26px;background:linear-gradient(125deg,#f1e0d0,#f9f1e8);gap:12px;overflow:hidden}
+.studio-cover[data-tone="purple"]{background:linear-gradient(125deg,#e8dbea,#f4edf5)}
+.studio-cover[data-tone="green"]{background:linear-gradient(125deg,#dfe9df,#f4f3e9)}
+.studio-cover[data-tone="rose"]{background:linear-gradient(125deg,#f1dcd7,#fbefe8)}
+.studio-cover span{font-size:12px;font-weight:800;letter-spacing:.15em;color:#695365;max-width:55%}
+.studio-cover img{width:100px;height:100px;object-fit:contain;flex:none;filter:drop-shadow(0 5px 5px #6d4b3420)}
+.studio-cover.has-slide{padding:0;display:block;min-height:0;background:#f3e4d8}.studio-cover.has-slide img{width:100%;height:auto;display:block;filter:none;aspect-ratio:16/9;object-fit:cover}
+.filters{padding:12px;background:#fffdfa;border:1px solid var(--line);border-radius:16px}.filters button{border-radius:999px;background:transparent;border-color:transparent}.filters button[aria-pressed=true]{background:#755b80;border-color:#755b80}
+.skills{gap:16px}.skill{border:1px solid var(--line);border-top:0;background:#fffdfa;border-radius:18px;padding:22px;box-shadow:0 6px 18px #49332408}.skill:nth-child(even){background:#f5edf5}.skill h3{font-size:18px}.skill .jacy-skill-icon{width:76px;height:76px}
+#experience>.eyebrow{margin-left:0}.timeline{padding-left:22px;border-left:2px solid #d4bfd8}.timeline .role-card{position:relative}.timeline .role-card:before{content:"";position:absolute;left:-31px;top:27px;width:13px;height:13px;background:#a991b0;border:3px solid var(--bg);border-radius:50%}.role-card{border-radius:18px;box-shadow:0 5px 18px #49332407}.edu-stack .role-card{background:#f4ecf4}.role-period{background:#f0e5ee;color:#644d70}
+#thesis-sheet{max-width:1100px}.studio-thesis-head{margin-top:0}.studio-thesis-head img{max-height:235px}
+#thesis-content{background:#fffdfa;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,48px);box-shadow:0 8px 26px #4b302a08}
+#thesis-content:empty{display:none}#thesis-content>h1{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(25px,4vw,43px);line-height:1.4}#thesis-content>.case-section{padding-top:20px;max-width:78ch}#thesis-content .lab{background:#f8f3f7;border-color:#e5d5e7}
+#detail{background:#fffdfa;border-radius:24px}#detail>.close{position:sticky;top:0;z-index:2;background:#fffdfa;border-radius:999px;box-shadow:0 4px 12px #3b241211}#detailbody>.studio-cover{width:100%;margin:0 0 24px;border-radius:16px;min-height:110px}#detailbody>.studio-cover img{width:85px;height:85px}#detailbody>.case-section{padding:22px;border:1px solid var(--line);border-radius:14px;background:#fff}#detailbody>.lab{background:#f5edf5;border-color:#e5d5e7}#alinSlideGallery{background:#f9f2ec;border:1px solid var(--line);padding:clamp(12px,3vw,28px);border-radius:18px}
+footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AUTOMATION";display:block;color:var(--plum);font-weight:800;letter-spacing:.13em;margin-bottom:8px}
+@media(max-width:720px){main{padding:0 16px}nav{padding:10px 16px}.logo{font-size:19px}.sheet-nav a{padding:6px 9px}.studio-pagehead{grid-template-columns:1fr;gap:8px;padding:22px}.studio-pagehead img{max-height:175px}.studio-cover{min-height:125px}.studio-cover img{width:78px;height:78px}.skill{padding:14px}.skill .jacy-skill-icon{width:52px;height:52px}main>section{padding:34px 0}#detailbody>.case-section{padding:14px}}
+@media print{.studio-pagehead,.studio-cover{display:none!important}.skill,.role-card,#thesis-content{box-shadow:none}}
 </style></head><body><header><nav><a class="logo" href="./">Jacy Studio</a><div class="sheet-nav"><a href="./" data-sheet="home">首頁</a><a href="./?sheet=thesis" data-sheet="thesis">論文</a><a href="./?sheet=works" data-sheet="works">作品</a></div></nav></header><main id="top"><p id="preview-note" hidden>管理員草稿預覽</p><div class="hero" data-view="home">
   <div>
     <h1>Hi，我是 <span>Jacy</span></h1>
@@ -105,5 +137,15 @@ const hero=document.querySelector('.hero[data-view="home"] .hero-art');if(hero){
 const work=document.querySelector('#work > h2');if(work){const b=document.createElement('div');b.className='jacy-work-banner';const t=document.createElement('div');t.className='jacy-banner-copy';t.innerHTML='<div class="eyebrow">THE STUDIO</div><h3>把想法做成可以體驗的作品</h3><p>從需求、設計到測試，探索 AI 與自動化的實際應用。</p>';b.append(t,image('jacy-banner.webp','','',()=>b.classList.add('ready')));work.after(b)}
 const files=['check','code','chat','flow'];document.querySelectorAll('#skills .skill').forEach((s,i)=>{if(files[i])s.prepend(image('jacy-icon-'+files[i]+'.webp','','jacy-skill-icon'))});
 const about=document.querySelector('#about > .contact-box');if(about){const shell=document.createElement('div');shell.className='jacy-contact-visual';about.before(shell);shell.append(about,image('jacy-workspace.webp','Mini Jacy 在工作桌前構思產品與流程','jacy-studio-image',()=>shell.classList.add('ready')))}
+})();
+</script><script>
+(()=>{const asset=(file,alt='')=>{const im=document.createElement('img');im.src='./'+file;im.alt=alt;im.decoding='async';im.loading='lazy';return im};
+function header(id,label,title,desc,file){const s=document.getElementById(id);if(!s)return;const h=document.createElement('div');h.className='studio-pagehead'+(id==='thesis-sheet'?' studio-thesis-head':'');const t=document.createElement('div');const e=document.createElement('div');e.className='eyebrow';e.textContent=label;const hd=document.createElement('h2');hd.textContent=title;const p=document.createElement('p');p.textContent=desc;t.append(e,hd,p);h.append(t,asset(file));s.prepend(h)}
+header('work','02 / THE PROJECT LAB','把想法做成作品','從需求分析、AI 協作到系統驗證，每個案例都是一次把想法落地的實驗。','jacy-banner.webp');
+header('thesis-sheet','01 / RESEARCH JOURNAL','從研究出發，讓技術可被驗證','碩士論文摘要、研究導讀與互動實驗，探索智能合約、資料視覺化與系統驗證。','jacy-workspace.webp');
+function theme(t){if(/阿林|人格|紀念/.test(t))return ['MEMORY & AI','rose','slide-01.webp'];if(/AI|人工智慧|對話/i.test(t))return ['AI APPLICATION','purple','jacy-icon-chat.webp'];if(/Python|Selenium|自動化|GAS|Apps Script/i.test(t))return ['AUTOMATION','green','jacy-icon-code.webp'];if(/專案|OMO|系統|流程/.test(t))return ['SYSTEM DESIGN','sand','jacy-icon-flow.webp'];return ['CREATIVE LAB','rose','jacy-icon-check.webp']}
+function cover(t,detail=false){const [label,tone,file]=theme(t);const d=document.createElement('div');d.className='studio-cover';d.dataset.tone=tone;const txt=document.createElement('span');txt.textContent=label;if(file==='slide-01.webp'&&!detail){d.classList.add('has-slide');d.append(asset(file,'從思念開始的機器人：作品封面'))}else{d.append(txt,asset(file==='slide-01.webp'?'jacy-icon-chat.webp':file))}return d}
+const work=document.getElementById('work');function decorate(){work?.querySelectorAll('.project').forEach(p=>{if(p.querySelector(':scope > .studio-cover'))return;const t=p.querySelector('h3')?.textContent;if(t)p.prepend(cover(t))})}if(work){decorate();new MutationObserver(decorate).observe(work,{childList:true,subtree:true})}
+const detail=document.getElementById('detailbody');function decorateDetail(){if(!detail||detail.querySelector(':scope > .studio-cover'))return;const t=detail.querySelector(':scope > h2')?.textContent;if(t)detail.prepend(cover(t,true))}if(detail)new MutationObserver(decorateDetail).observe(detail,{childList:true});
 })();
 </script></body></html>
