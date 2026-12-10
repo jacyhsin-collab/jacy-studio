@@ -136,6 +136,39 @@ footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AU
 .hero .jacy-portrait figcaption{margin:4px 0;font-size:11px}
 #about .jacy-studio-image{width:auto;max-width:100%;max-height:260px}
 @media(max-width:650px){.hero[data-view="home"]{grid-template-columns:1fr;gap:16px;padding:24px 0}.hero .jacy-portrait img{max-height:220px}}
+</style><style id="jacyThesisV5">
+#thesis-content>.research-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.43fr);gap:clamp(20px,3vw,36px);align-items:start;margin:28px 0}
+#thesis-content .research-layout>.case-section{min-width:0;max-width:none;margin:0;padding-top:20px;line-height:1.85}
+#thesis-content .research-layout>.case-section h3{font-size:clamp(18px,2vw,22px);margin:24px 0 12px;line-height:1.45}
+#thesis-content .research-layout>.case-section h3:first-child{margin-top:0}
+#thesis-content .research-layout>.case-section p{margin:0 0 15px;overflow-wrap:anywhere}
+.research-sidebar{display:flex;flex-direction:column;gap:14px;min-width:0}
+.research-card{border:1px solid #e4d5e5;border-radius:18px;background:#f6eff6;padding:16px;min-width:0}
+.research-card:nth-child(2){background:#f8eee4;border-color:#e8d9c9}
+.research-card:nth-child(3){background:#eff2e9;border-color:#dce3d5}
+.research-card h3{font-size:17px;margin:5px 0 12px;line-height:1.4}
+.research-card .eyebrow{font-size:10px;letter-spacing:.14em;color:#725c80}
+.research-card-head{display:flex;align-items:center;gap:9px}
+.research-card-head img{width:48px;height:48px;object-fit:contain;flex:none}
+.research-card-head h3{margin:4px 0}
+.research-roles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:12px}
+.research-role,.research-layer{min-width:0;padding:9px 8px;background:#fffdfa;border:1px solid #ded1dc;border-radius:9px}
+.research-role strong,.research-layer strong{display:block;font-size:12px;color:#644d70}
+.research-role span,.research-layer span{display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
+.research-layer{padding:9px 11px;border-color:#e4d4c6}
+.research-layer strong{font-size:13px;color:#775345}
+.research-link{text-align:center;color:#947d83;font-size:14px;line-height:1.4}
+.research-card .note{font-size:11px;line-height:1.6;margin:10px 0 0}
+.research-goals{display:grid;gap:7px;margin-top:12px}
+.research-goals div{display:flex;align-items:start;gap:7px;font-size:12px;line-height:1.5}
+.research-goals b{color:#60745e;font-size:14px;line-height:1.3}
+.research-toc{display:grid;gap:6px;margin:10px 0 0}
+.research-toc a{color:#654e70;font-size:12px;text-decoration:none;line-height:1.5;border-bottom:1px solid #e1d3e2;padding:5px 0}
+.research-toc a:hover{text-decoration:underline}
+#thesis-content .research-layout h3[id]{scroll-margin-top:90px}
+@media(max-width:850px){#thesis-content>.research-layout{grid-template-columns:1fr;gap:20px}.research-sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.research-sidebar{grid-template-columns:1fr}.research-layout>.case-section{font-size:15px}}
+@media print{#thesis-content>.research-layout{display:block}.research-sidebar{display:none}}
 </style></head><body><header><nav><a class="logo" href="./">Jacy Studio</a><div class="sheet-nav"><a href="./" data-sheet="home">首頁</a><a href="./?sheet=thesis" data-sheet="thesis">論文</a><a href="./?sheet=works" data-sheet="works">作品</a></div></nav></header><main id="top"><p id="preview-note" hidden>管理員草稿預覽</p><div class="hero" data-view="home">
   <div>
     <h1>Hi，我是 <span>Jacy</span></h1>
@@ -193,5 +226,14 @@ const detail=document.getElementById('detailbody');function decorateDetail(){if(
 (()=>{const hero=document.querySelector('.hero[data-view="home"]');const focus=hero?.querySelector('.hero-art');if(hero&&focus){focus.classList.add('home-focus');hero.append(focus);const icons=['chat','code','check'];focus.querySelectorAll(':scope > div').forEach((card,i)=>{const im=document.createElement('img');im.src='./jacy-icon-'+icons[i]+'.webp';im.alt='';im.width=44;im.height=44;im.decoding='async';card.prepend(im)})}
 const skills=document.querySelector('#skills');if(!skills)return;const h=skills.querySelector(':scope > h2');if(h){const p=document.createElement('p');p.className='studio-skills-intro';p.textContent='從需求到交付，將分析、開發協作與品質驗證串成完整的工作流程。';h.after(p)}
 const flows=[['需求拆解','驗收標準','邊界驗證'],['輸入檢核','批次處理','異常重試'],['情境設計','輸出評測','回饋校正'],['介面規格','跨系統驗證','版本追蹤']];skills.querySelectorAll('.skill').forEach((card,i)=>{if(!flows[i])return;const flow=document.createElement('div');flow.className='studio-skill-flow';flow.setAttribute('aria-label','代表性實作流程');flows[i].forEach((t,j)=>{if(j){const arrow=document.createElement('b');arrow.textContent='→';arrow.setAttribute('aria-hidden','true');flow.append(arrow)}const n=document.createElement('span');n.textContent=t;flow.append(n)});card.append(flow)});
+})();
+</script><script>
+(()=>{const article=document.getElementById('thesis-content');if(!article)return;
+function mount(){const body=article.querySelector(':scope > .case-section');if(!body||article.querySelector(':scope > .research-layout'))return;
+const wrap=document.createElement('div');wrap.className='research-layout';const aside=document.createElement('aside');aside.className='research-sidebar';aside.setAttribute('aria-label','研究視覺導讀');
+aside.innerHTML='<div class="research-card"><div class="research-card-head"><img src="./jacy-icon-flow.webp" alt="" loading="lazy"><div><div class="eyebrow">01 / STAKEHOLDERS</div><h3>採購履約的四個角色</h3></div></div><div class="research-roles"><div class="research-role"><strong>廠商</strong><span>提交驗收文件</span></div><div class="research-role"><strong>承辦</strong><span>審核履約資料</span></div><div class="research-role"><strong>主計室</strong><span>核算撥款</span></div><div class="research-role"><strong>稽核單位</strong><span>追溯紀錄</span></div></div><p class="note">依角色權責完成作業，同時保留文件核驗及合約調整的空間。</p></div><div class="research-card"><div class="research-card-head"><img src="./jacy-icon-code.webp" alt="" loading="lazy"><div><div class="eyebrow">02 / ARCHITECTURE</div><h3>三層系統原型</h3></div></div><div class="research-layer"><strong>Streamlit</strong><span>角色操作介面</span></div><div class="research-link" aria-hidden="true">↕</div><div class="research-layer"><strong>Solidity</strong><span>履約狀態與文件雜湊</span></div><div class="research-link" aria-hidden="true">＋</div><div class="research-layer"><strong>MySQL</strong><span>鏈下資料與跨案件查詢</span></div><p class="note">概念分層示意，非實際 API 拓樸或完整部署架構。</p></div><div class="research-card"><div class="research-card-head"><img src="./jacy-icon-check.webp" alt="" loading="lazy"><div><div class="eyebrow">03 / RESEARCH FOCUS</div><h3>研究關注的問題</h3></div></div><div class="research-goals"><div><b aria-hidden="true">✓</b>付款條件調整與履約流程</div><div><b aria-hidden="true">✓</b>角色權限與文件核驗</div><div><b aria-hidden="true">✓</b>鏈上、鏈下資料分工</div></div><p class="note">研究問題摘要，不代表已量化驗證的成效。</p></div>';
+const heads=[...body.querySelectorAll('h3')];if(heads.length){const card=document.createElement('div');card.className='research-card';const label=document.createElement('div');label.className='eyebrow';label.textContent='04 / CONTENTS';const title=document.createElement('h3');title.textContent='快速閱讀';const toc=document.createElement('div');toc.className='research-toc';heads.forEach((h,i)=>{if(!h.id)h.id='research-heading-'+(i+1);const link=document.createElement('a');link.href='#'+h.id;link.textContent=h.textContent;link.addEventListener('click',e=>{e.preventDefault();h.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});toc.append(link)});card.append(label,title,toc);aside.append(card)}
+body.before(wrap);wrap.append(body,aside)}
+new MutationObserver(mount).observe(article,{childList:true});mount();
 })();
 </script></body></html>
