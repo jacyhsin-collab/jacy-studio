@@ -95,6 +95,40 @@ main>section{padding:54px 0}main>section>h2,main>section>.eyebrow+h2{font-family
 footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AUTOMATION";display:block;color:var(--plum);font-weight:800;letter-spacing:.13em;margin-bottom:8px}
 @media(max-width:720px){main{padding:0 16px}nav{padding:10px 16px}.logo{font-size:19px}.sheet-nav a{padding:6px 9px}.studio-pagehead{grid-template-columns:1fr;gap:8px;padding:22px}.studio-pagehead img{max-height:175px}.studio-cover{min-height:125px}.studio-cover img{width:78px;height:78px}.skill{padding:14px}.skill .jacy-skill-icon{width:52px;height:52px}main>section{padding:34px 0}#detailbody>.case-section{padding:14px}}
 @media print{.studio-pagehead,.studio-cover{display:none!important}.skill,.role-card,#thesis-content{box-shadow:none}}
+</style><style id="jacyHomeV3">
+.hero[data-view="home"]{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;padding:40px 0 28px;align-items:center}
+.hero[data-view="home"]>div:first-child{padding:0;min-width:0}
+.hero h1{font-size:clamp(40px,5.4vw,76px);margin:8px 0 16px}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);margin:10px 0}
+.hero p.muted{margin:13px 0;line-height:1.8}
+.hero .sheet-actions{margin-top:22px}
+.jacy-hero-side{display:block}
+.jacy-portrait.ready{padding:14px 16px 8px;margin:0;background:radial-gradient(ellipse at 60% 40%,#eaddf0,#f8eee5 72%);border-radius:24px}
+.jacy-portrait img{width:min(100%,300px);max-height:330px}
+.hero .hero-art.home-focus{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:none;color:var(--ink);padding:0;border:0;border-radius:0}
+.hero .home-focus h2{grid-column:1/-1;font-size:13px;letter-spacing:.08em;color:var(--muted);margin:0 0 1px}
+.hero .home-focus div{display:grid;grid-template-columns:44px 1fr;grid-template-rows:auto auto;align-items:center;gap:2px 11px;border:1px solid var(--line);background:#fffdfa;padding:13px 15px;border-radius:15px;min-width:0}
+.hero .home-focus div:nth-of-type(2){background:#f5edf5}.hero .home-focus div:nth-of-type(3){background:#f1f2e9}
+.hero .home-focus img{grid-row:1/3;width:44px;height:44px;object-fit:contain}
+.hero .home-focus strong{font-size:15px;line-height:1.45}.hero .home-focus span{font-size:12px;line-height:1.5;color:var(--muted)}
+#skills{padding:32px 0 40px}
+#skills>h2{margin:8px 0 8px}
+.studio-skills-intro{color:var(--muted);font-size:14px;margin:0 0 20px}
+#skills .skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#skills .skill{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:18px;align-content:start;border:1px solid #e4d6cd;border-radius:20px;padding:22px;background:#fffaf4;overflow:hidden}
+#skills .skill:nth-child(2){background:#f1f3ea;border-color:#dce2d5}
+#skills .skill:nth-child(3){background:#f3eaf5;border-color:#e2d3e6}
+#skills .skill:nth-child(4){background:#faece8;border-color:#ead8d3}
+#skills .skill .jacy-skill-icon.ready{grid-column:1;grid-row:1/4;width:96px;height:96px;margin:0;align-self:center}
+#skills .skill h3{grid-column:2;margin:0 0 6px;font-size:20px}
+#skills .skill p{grid-column:2;margin:0;line-height:1.65}
+#skills .skill .tags{grid-column:2;margin:12px 0 0;gap:5px}
+#skills .skill .tag{font-size:11px;background:#ffffffb5;border:1px solid #b79b9530}
+.studio-skill-flow{grid-column:1/-1;display:flex;align-items:center;gap:5px;margin-top:16px;padding-top:12px;border-top:1px solid #b79b9540;flex-wrap:wrap}
+.studio-skill-flow span{font-size:11px;font-weight:650;color:#6d555e;background:#fffdfa;border:1px solid #d8c8ca;border-radius:7px;padding:4px 8px}
+.studio-skill-flow b{font-size:12px;color:#967e92;font-weight:500}
+@media(max-width:850px){.hero[data-view="home"]{gap:20px 24px}#skills .skill{grid-template-columns:64px minmax(0,1fr);column-gap:12px;padding:16px}#skills .skill .jacy-skill-icon.ready{width:64px;height:64px}}
+@media(max-width:650px){.hero[data-view="home"]{grid-template-columns:1fr;padding:28px 0 24px}.hero .hero-art.home-focus{grid-template-columns:1fr;gap:8px}.jacy-portrait img{max-height:260px}#skills .skills{grid-template-columns:1fr}.hero .home-focus div{padding:10px 12px}#skills{padding:28px 0}}
 </style></head><body><header><nav><a class="logo" href="./">Jacy Studio</a><div class="sheet-nav"><a href="./" data-sheet="home">首頁</a><a href="./?sheet=thesis" data-sheet="thesis">論文</a><a href="./?sheet=works" data-sheet="works">作品</a></div></nav></header><main id="top"><p id="preview-note" hidden>管理員草稿預覽</p><div class="hero" data-view="home">
   <div>
     <h1>Hi，我是 <span>Jacy</span></h1>
@@ -147,5 +181,10 @@ function theme(t){if(/阿林|人格|紀念/.test(t))return ['MEMORY & AI','rose'
 function cover(t,detail=false){const [label,tone,file]=theme(t);const d=document.createElement('div');d.className='studio-cover';d.dataset.tone=tone;const txt=document.createElement('span');txt.textContent=label;if(file==='slide-01.webp'&&!detail){d.classList.add('has-slide');d.append(asset(file,'從思念開始的機器人：作品封面'))}else{d.append(txt,asset(file==='slide-01.webp'?'jacy-icon-chat.webp':file))}return d}
 const work=document.getElementById('work');function decorate(){work?.querySelectorAll('.project').forEach(p=>{if(p.querySelector(':scope > .studio-cover'))return;const t=p.querySelector('h3')?.textContent;if(t)p.prepend(cover(t))})}if(work){decorate();new MutationObserver(decorate).observe(work,{childList:true,subtree:true})}
 const detail=document.getElementById('detailbody');function decorateDetail(){if(!detail||detail.querySelector(':scope > .studio-cover'))return;const t=detail.querySelector(':scope > h2')?.textContent;if(t)detail.prepend(cover(t,true))}if(detail)new MutationObserver(decorateDetail).observe(detail,{childList:true});
+})();
+</script><script>
+(()=>{const hero=document.querySelector('.hero[data-view="home"]');const focus=hero?.querySelector('.hero-art');if(hero&&focus){focus.classList.add('home-focus');hero.append(focus);const icons=['chat','code','check'];focus.querySelectorAll(':scope > div').forEach((card,i)=>{const im=document.createElement('img');im.src='./jacy-icon-'+icons[i]+'.webp';im.alt='';im.width=44;im.height=44;im.decoding='async';card.prepend(im)})}
+const skills=document.querySelector('#skills');if(!skills)return;const h=skills.querySelector(':scope > h2');if(h){const p=document.createElement('p');p.className='studio-skills-intro';p.textContent='從需求到交付，將分析、開發協作與品質驗證串成完整的工作流程。';h.after(p)}
+const flows=[['需求拆解','驗收標準','邊界驗證'],['輸入檢核','批次處理','異常重試'],['情境設計','輸出評測','回饋校正'],['介面規格','跨系統驗證','版本追蹤']];skills.querySelectorAll('.skill').forEach((card,i)=>{if(!flows[i])return;const flow=document.createElement('div');flow.className='studio-skill-flow';flow.setAttribute('aria-label','代表性實作流程');flows[i].forEach((t,j)=>{if(j){const arrow=document.createElement('b');arrow.textContent='→';arrow.setAttribute('aria-hidden','true');flow.append(arrow)}const n=document.createElement('span');n.textContent=t;flow.append(n)});card.append(flow)});
 })();
 </script></body></html>
