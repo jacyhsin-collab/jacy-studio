@@ -169,6 +169,23 @@ footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AU
 @media(max-width:850px){#thesis-content>.research-layout{grid-template-columns:1fr;gap:20px}.research-sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.research-sidebar{grid-template-columns:1fr}.research-layout>.case-section{font-size:15px}}
 @media print{#thesis-content>.research-layout{display:block}.research-sidebar{display:none}}
+</style><style>
+#opsDash{background:#f6f1ed;border:1px solid #e4d9d2;border-radius:20px;padding:20px;margin:20px 0;color:#51434a;font:14px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums;container-type:inline-size}
+#opsDash h3{font-size:23px;margin:0}#opsDash h4{font-size:17px;margin:0 0 6px}#opsDash small{font-size:12px;font-weight:500}
+.opTop,.opFilters,.opLine,.opBar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.opTop{justify-content:space-between}.opTop>span{background:white;border-radius:20px;padding:4px 12px}
+.opFilters{margin:16px 0;align-items:end}.opFilters label{flex:1;min-width:115px}
+#opsDash :is(select,button){background:white;font:inherit;padding:6px 9px;color:inherit;border:1px solid #d8caca;border-radius:9px;height:40px;cursor:pointer}
+#opsDash select{display:block;width:100%}#opsDash button{background:#6b5072;color:white}
+.opStats,.opGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.opGrid{grid-template-columns:1.45fr 1fr}.opGrid>div,.opStats>div{background:#fffdfb;border-radius:14px;padding:15px;min-width:0}
+.opStats>div{background:#eee4f1}.opStats>div:nth-child(2){background:#e1ede6}.opStats>div:nth-child(3){background:#f7e3d8}.opStats>div:last-child{background:#685171;color:white}
+.opStats strong{display:block;font-size:clamp(20px,3.4cqw,30px)}.opGrid svg{display:block;width:100%;margin-top:10px;fill:#665466;font-size:14px}.opGrid rect{cursor:pointer}
+.opRing,.opRing b{display:grid;place-items:center;border-radius:50%;width:116px;height:116px;margin:10px auto}.opRing b{width:84px;height:84px;background:#fffdfb;margin:0}
+.opLine i{height:10px;width:10px;border-radius:50%}.opLine b{margin-left:auto}.opBar{margin:9px 0}.opBar span{flex:1;background:#eeeae5}.opBar i{display:block;background:#54857b;height:11px}.opBar :is(i,span){border-radius:8px}
+.opAlerts{max-height:132px;overflow:auto;margin:8px 0;font-size:13px}.opAlerts div{padding:5px 0;border-top:1px solid #ebe3dd}.opAlerts b,.opGrid strong{color:#984124}
+#opsDash summary{cursor:pointer;font-weight:bold}
+@container(max-width:670px){.opGrid{grid-template-columns:100%}.opStats{grid-template-columns:repeat(2,minmax(0,1fr))}.opStats>div,.opGrid>div{padding:10px}.opFilters label{min-width:45%}.opGrid svg{font-size:16px}}
+@media(max-width:540px){#opsDash{padding:10px;font-size:13px}.opStats{gap:6px}}
 </style></head><body><header><nav><a class="logo" href="./">Jacy Studio</a><div class="sheet-nav"><a href="./" data-sheet="home">首頁</a><a href="./?sheet=thesis" data-sheet="thesis">論文</a><a href="./?sheet=works" data-sheet="works">作品</a></div></nav></header><main id="top"><p id="preview-note" hidden>管理員草稿預覽</p><div class="hero" data-view="home">
   <div>
     <h1>Hi，我是 <span>Jacy</span></h1>
@@ -235,5 +252,78 @@ aside.innerHTML='<div class="research-card"><div class="research-card-head"><img
 const heads=[...body.querySelectorAll('h3')];if(heads.length){const card=document.createElement('div');card.className='research-card';const label=document.createElement('div');label.className='eyebrow';label.textContent='04 / CONTENTS';const title=document.createElement('h3');title.textContent='快速閱讀';const toc=document.createElement('div');toc.className='research-toc';heads.forEach((h,i)=>{if(!h.id)h.id='research-heading-'+(i+1);const link=document.createElement('a');link.href='#'+h.id;link.textContent=h.textContent;link.addEventListener('click',e=>{e.preventDefault();h.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});toc.append(link)});card.append(label,title,toc);aside.append(card)}
 body.before(wrap);wrap.append(body,aside)}
 new MutationObserver(mount).observe(article,{childList:true});mount();
+})();
+</script><script>
+(function ops(){
+const root=document.querySelector('#detailbody');
+function mount(){
+ if(!root.querySelector('#rawRows')||root.querySelector('#opsDash'))return;
+ const panel=document.createElement('section');
+ panel.id='opsDash';
+ panel.setAttribute('aria-label','人力與產值互動儀表板');
+ root.querySelector('.case-section').before(panel);
+ const staff=['小禾（新人）','小夏','小秋'], types=['商品建檔','規格校對','圖片審核'], colors=['#86668e','#53827a','#cd825e'];
+ const days=Array.from({length:20},(_,i)=>`11/${String(2+i+2*Math.floor(i/5)).padStart(2,'0')}`);
+ const options=a=>a.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
+ panel.innerHTML=`<div class="opTop"><div><span class="eyebrow">OPERATIONS　 /　2026.11</span><h3>人力與產值儀表板</h3></div><span>虛構資料示範</span></div>
+ <div class="opFilters"><label>日期<select><option value="">四週總覽</option>${options(days)}</select></label><label>人員<select><option value="">全體人員</option>${options(staff)}</select></label><label>作業類型<select><option value="">全部作業</option>${options(types)}</select></label><button type="button">重設</button></div>
+ <div class="opData" aria-live="polite"></div>
+ <details><summary>指標怎麼算？</summary>每小時產出＝完成件數 ÷ 有效工時。有效工時依作業類型分配，包含作業及準備時間，已扣除休息。平均處理時間＝已結案件的總處理分鐘 ÷ 完成件數。進件量包含已結案與待處理案件。時限示範為領件後 60 分鐘，各日以當天收尾時的狀態計算。</details>`;
+ const fields=[...panel.querySelectorAll('select')];
+ const rows=[];
+ days.forEach((day,d)=>staff.forEach((person,p)=>types.forEach((type,t)=>{
+  const seed=d*13+p*7+t*5, min=[175,135,95][t]+seed%25-12;
+  const rate=[8,11,15][t]*(p===0?.55+d*.024:p===1?1.05:.97)*(1+(seed%9-4)*.023);
+  const n=Math.round(rate*min/60);
+  const open=seed%3, age=(seed*17+9)%80;
+  rows.push({d,p,t,min,n,work:Math.round(min*(.84+seed%10/100)),incoming:n+open,late:open&&age>=60?1:0,near:open&&age>=45&&age<60?1:0,age,id:'S'+(1001+rows.length)});
+ })));
+ const sum=(r,k)=>r.reduce((s,x)=>s+x[k],0),rate=r=>sum(r,'n')*60/sum(r,'min');
+ function draw(){
+  const [date,who,kind]=fields.map(x=>x.value);
+  const history=rows.filter(r=>(who===''||r.p===+who)&&(kind===''||r.t===+kind));
+  const data=history.filter(r=>date===''||r.d===+date);
+  const done=sum(data,'n'),hours=sum(data,'min')/60,total=sum(data,'incoming');
+  const metrics=[['完成件數',done.toLocaleString('zh-TW'),'件'],['有效工時',hours.toFixed(1),'小時'],['平均處理時間',(sum(data,'work')/done).toFixed(1),'分／件'],['每小時產出',rate(data).toFixed(1),'件']];
+  const trend=days.map((_,i)=>rate(history.filter(r=>r.d===i)));
+  const max=Math.ceil(Math.max(...trend)/4)*4;
+  const X=i=>32+i*20,Y=v=>154-v*136/max;
+  const selected=date===''?19:+date;
+  let start=0;
+  const shares=types.map((_,t)=>sum(data.filter(r=>r.t===t),'incoming')/total*100);
+  const stops=shares.map((v,i)=>`${colors[i]} ${start}% ${start+=v}%`).join(',');
+  const weeks=[0,1,2,3].map(w=>rate(rows.filter(r=>r.p===0&&Math.floor(r.d/5)===w&&(kind===''||r.t===+kind))));
+  const alerts=data.filter(r=>r.late||r.near).sort((a,b)=>b.d-a.d||b.age-a.age);
+  panel.querySelector('.opData').innerHTML=`<div class="opStats">${metrics.map(([k,v,u])=>`<div>${k}<strong>${v} <small>${u}</small></strong></div>`).join('')}</div>
+  <div class="opGrid"><div><h4>每日產能趨勢 <small>件／小時</small></h4>
+  <div>${days[selected]}　${trend[selected].toFixed(1)} 件／小時 · 點選圖上日期看單日</div>
+  <svg viewBox="0 0 430 184" role="img" aria-label="四週每日產能，亦可用上方日期選單查看">
+  ${[0,1,2,3,4].map(i=>`<path d="M30 ${Y(max*i/4)}H420" stroke="#eee7e2"/><text x="1" y="${Y(max*i/4)+5}">${max*i/4}</text>`).join('')}
+  <polygon fill="#e5d9ea" opacity=".55" points="32,154 ${trend.map((v,i)=>`${X(i)},${Y(v)}`).join(' ')} 412,154"/>
+  <polyline fill="none" stroke="#805b8a" stroke-width="3" points="${trend.map((v,i)=>`${X(i)},${Y(v)}`).join(' ')}"/>
+  ${trend.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${selected===i?6:3}" fill="${selected===i?'#b65d37':'#805b8a'}"/>${[0,5,10,15,19].includes(i)?`<text x="${X(i)}" y="177" text-anchor="middle">${days[i]}</text>`:''}<rect data-day="${i}" x="${X(i)-10}" width="20" height="184" fill="transparent"><title>${days[i]}　${v.toFixed(1)} 件／小時</title></rect>`).join('')}</svg></div>
+  <div><h4>進件分布</h4><div class="opRing" style="background:conic-gradient(${stops})"><b>${total.toLocaleString('zh-TW')} 件</b></div>
+  ${types.map((t,i)=>`<div class="opLine"><i style="background:${colors[i]}"></i>${t}<b>${shares[i].toFixed(1)}%</b></div>`).join('')}</div>
+  <div><h4>新人熟練度追蹤</h4>固定比較小禾四週產能，依作業類型更新
+  ${weeks.map((v,i)=>`<div class="opBar">第 ${i+1} 週<span><i style="width:${v/Math.max(...weeks)*100}%"></i></span><b>${v.toFixed(1)}</b></div>`).join('')}
+  每小時產出從 ${weeks[0].toFixed(1)} 件增加到 ${weeks[3].toFixed(1)} 件。</div>
+  <div><h4>SLA 時限預警</h4><strong>已逾時 ${sum(data,'late')} 件　即將到期 ${sum(data,'near')} 件</strong>
+  <div class="opAlerts">${alerts.map(r=>`<div>${days[r.d]} · ${r.id} · ${staff[r.p].slice(0,2)} · ${types[r.t]} <b>${r.late?'已逾時 '+(r.age-60):'剩 '+(60-r.age)} 分</b></div>`).join('')||'所選範圍內沒有預警案件。'}</div>
+  剩餘 15 分鐘內提醒，滿 60 分鐘列為逾時。</div></div>`;
+ }
+ fields.forEach(f=>f.onchange=draw);
+ panel.querySelector('button').onclick=()=>{fields.forEach(f=>f.value='');draw()};
+ panel.addEventListener('click',e=>{const rect=e.target.closest('[data-day]');if(rect){fields[0].value=rect.dataset.day;draw()}});
+ draw();
+}
+new MutationObserver(mount).observe(root,{childList:true});mount();
+if(new URLSearchParams(location.search).get('demo')==='gas'){
+ const cards=document.querySelector('#projects');
+ const observer=new MutationObserver(()=>{
+  const card=[...cards.querySelectorAll('.project')].find(c=>c.querySelector('h3')?.textContent.includes('人力與產值'));
+  if(card){observer.disconnect();card.querySelector('[data-open]')?.click()}
+ });
+ observer.observe(cards,{childList:true});
+}
 })();
 </script></body></html>
