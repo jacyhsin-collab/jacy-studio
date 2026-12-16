@@ -187,7 +187,7 @@ footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AU
 @container(max-width:670px){.opGrid{grid-template-columns:100%}.opStats{grid-template-columns:repeat(2,minmax(0,1fr))}.opStats>div,.opGrid>div{padding:10px}.opFilters label{min-width:45%}.opGrid svg{font-size:16px}}
 @media(max-width:540px){#opsDash{padding:10px;font-size:13px}.opStats{gap:6px}}
 </style><style>
-#retail{scroll-margin-top:75px}.rxCard{border-radius:22px;padding:clamp(12px,3vw,28px);background:#fffbf6;border:1px solid var(--line)}
+#retail{scroll-margin-top:85px}#retail h3{margin:32px 0 8px}.dayNumbers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.dayNumbers div{background:#f1f1e8;padding:12px;border-radius:14px;font-size:14px}.dayNumbers strong{display:block;font-size:24px}.dayStatus{margin:14px 0}.rxFoot{margin-top:24px}.rxFoot p{font-size:15px;margin:6px 0 12px}@media(max-width:600px){.dayNumbers{grid-template-columns:1fr 1fr}}.rxCard{border-radius:22px;padding:clamp(12px,3vw,28px);background:#fffbf6;border:1px solid var(--line)}
 .rxGrid,.rxKeys{display:flex;gap:12px;flex-wrap:wrap}.rxGrid{margin:18px 0;gap:22px;align-items:center}.rxGrid>div:first-child{flex:2 1 370px;min-width:0;overflow:auto}.rxKeys button{background:white;color:#604555;border:1px solid #ddcfd6;border-radius:22px;font:inherit;font-size:14px;padding:8px 14px;cursor:pointer}.rxKeys button[aria-pressed=true]{background:#684c64;color:white}
 .rxGrid table{width:100%;border-collapse:collapse;font-size:clamp(12px,2vw,15px);font-variant-numeric:tabular-nums}.rxGrid td,.rxGrid th{border:0;border-bottom:1px solid #ebded6;text-align:left;padding:7px 3px;white-space:nowrap}.rxGrid tr>:last-child{text-align:right}.rxDup{background:#ffe9dc;color:#873813}.rxTotal{flex:1 1 220px;border-radius:16px;padding:20px;background:#f0eaf3}.rxTotal strong{display:block;font-size:32px}.rxTotal p{margin:0;font-size:15px}.rxCard summary{cursor:pointer;font-weight:bold}.rxCard pre{overflow:auto;font-size:14px;background:#f3eee9;padding:15px;border-radius:12px}
 </style></head><body><header><nav><a class="logo" href="./">Jacy Studio</a><div class="sheet-nav"><a href="./" data-sheet="home">首頁</a><a href="./?sheet=thesis" data-sheet="thesis">論文</a><a href="./?sheet=works" data-sheet="works">作品</a></div></nav></header><main id="top"><p id="preview-note" hidden>管理員草稿預覽</p><div class="hero" data-view="home">
@@ -196,7 +196,7 @@ footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AU
     <p class="lead"><strong>吳欣潔｜零售數據分析與流程自動化</strong></p>
     <p class="muted">「今天的產出少了，是工時變短、每件花的時間變長，還是資料漏記了？」這是我做營運數據分析時，喜歡追根究柢的問題。</p>
     <p class="muted">我在酷澎做過商品資料清洗和產能週報，現在是 91APP 的專案經理，負責零售系統串接與驗收。從一筆紀錄到一張報表，我最在意的是能不能查出數字怎麼來的。</p>
-    <div class="sheet-actions"><a href="./?sheet=works&amp;demo=gas" class="btn primary">看產能儀表板</a><a href="#retail" class="btn">試做交易對帳</a><a href="#experience" class="btn">經歷與履歷</a></div>
+    <div class="sheet-actions"><a href="./?sheet=works&amp;demo=gas" class="btn primary">看產能儀表板</a><a href="#retail" class="btn">體驗零售日報對帳</a><a href="#experience" class="btn">經歷與履歷</a></div>
   </div>
   <aside class="hero-art" aria-labelledby="hero-interests">
     <h2 id="hero-interests">在酷澎，從作業紀錄到營運週報</h2>
@@ -205,9 +205,35 @@ footer{font-size:13px}footer:before{content:"JACY STUDIO  /  PRODUCT · AI · AU
     <div><strong>03　追蹤每小時產出</strong><span>每週把完成件數除以有效工時，再搭配平均處理時間，觀察新人熟悉作業後的產能變化。</span></div>
   </aside>
 </div>
-<section id="thesis-sheet" data-view="thesis" hidden><p id="thesis-status" role="status">正在載入論文…</p><article id="thesis-content"></article></section><section id="work" data-view="works" hidden><h2>作品與互動實驗</h2><div class="sheet-actions" style="margin-bottom:22px"><a class="btn primary" href="./?sheet=works&amp;demo=gas">人力與產值管理 · 互動儀表板</a><a class="btn" href="./#retail">零售交易對帳 · SQL 練習</a></div><div id="filters" class="filters" aria-label="作品分類"></div><p id="work-status" role="status">正在載入作品…</p><article class="project" style="margin:18px 0"><div class="eyebrow">PUBLIC DEMO · BETA</div><h3>AI Learning Studio｜個人化互動學習平台</h3><p>將學習目標轉換為 AI 教材指令，再透過結構化 JSON 匯入課程、操作情境實驗、完成測驗及錯題補強。內建 QA 邊界值分析範例，可直接體驗缺陷探索。</p><div class="tags"><span class="tag">AI Application</span><span class="tag">Prompt Engineering</span><span class="tag">Interactive QA</span><span class="tag">JavaScript</span></div><p class="note">免費展示版，免登入、免 API 金鑰。自訂教材需使用外部 AI；學習紀錄保存在本機瀏覽器。</p><div class="sheet-actions"><a class="btn primary" href="https://jacyhsin-collab.github.io/ai-learning-studio/" target="_blank" rel="noopener noreferrer">立即體驗</a><a class="btn" href="https://github.com/jacyhsin-collab/ai-learning-studio" target="_blank" rel="noopener noreferrer">查看原始碼</a></div></article><div class="grid" id="projects"></div></section><section data-view="home" id="retail">
-<div class="eyebrow">Retail lab　/　SQL 基礎練習 · 模擬資料</div>
-<h2>三筆交易，怎麼會多算 300 元？</h2>
+<section id="thesis-sheet" data-view="thesis" hidden><p id="thesis-status" role="status">正在載入論文…</p><article id="thesis-content"></article></section><section id="work" data-view="works" hidden><h2>作品與互動實驗</h2><div class="sheet-actions" style="margin-bottom:22px"><a class="btn primary" href="./?sheet=works&amp;demo=gas">人力與產值管理 · 互動儀表板</a></div><article class="project" style="margin:18px 0"><div class="eyebrow">自主學習作品 · 模擬資料</div><h3>零售日報｜門市缺報與交易對帳</h3><p>收到 7,000 筆日報，為什麼仍有門市沒交？切換補件進度與會員串接條件，觀察筆數和金額的變化。</p><div class="sheet-actions"><a class="btn primary" href="./#retail">操作兩個情境</a></div></article><div id="filters" class="filters" aria-label="作品分類"></div><p id="work-status" role="status">正在載入作品…</p><article class="project" style="margin:18px 0"><div class="eyebrow">PUBLIC DEMO · BETA</div><h3>AI Learning Studio｜個人化互動學習平台</h3><p>將學習目標轉換為 AI 教材指令，再透過結構化 JSON 匯入課程、操作情境實驗、完成測驗及錯題補強。內建 QA 邊界值分析範例，可直接體驗缺陷探索。</p><div class="tags"><span class="tag">AI Application</span><span class="tag">Prompt Engineering</span><span class="tag">Interactive QA</span><span class="tag">JavaScript</span></div><p class="note">免費展示版，免登入、免 API 金鑰。自訂教材需使用外部 AI；學習紀錄保存在本機瀏覽器。</p><div class="sheet-actions"><a class="btn primary" href="https://jacyhsin-collab.github.io/ai-learning-studio/" target="_blank" rel="noopener noreferrer">立即體驗</a><a class="btn" href="https://github.com/jacyhsin-collab/ai-learning-studio" target="_blank" rel="noopener noreferrer">查看原始碼</a></div></article><div class="grid" id="projects"></div></section><section data-view="home" id="retail">
+<div class="eyebrow">Retail lab　/　自主學習作品 · 模擬資料</div>
+<h2>零售日報上線前，我會先查哪兩件事？</h2>
+<p>我把電商營運的對帳經驗延伸到零售情境，練習用 SQL 回答兩個問題。第一，該回報的門市都到了嗎？第二，補上會員資料後，營業額還對嗎？</p>
+<h3>01　收到 6,980 筆日報，還差幾間門市？</h3>
+<p>假設今天有 7,000 間營業門市，每店應交一份日報。有 10 間各重送一次，內容相同。試著補收缺報門市，觀察收件數和實際涵蓋率。</p>
+<div id="dailyLab" class="rxCard">
+<div class="rxKeys"><button type="button" aria-pressed="true">上午收件</button><button type="button" aria-pressed="false">補收 20 店</button><button type="button" aria-pressed="false">全部補齊</button></div>
+<div class="dayNumbers"></div><div class="dayStatus" aria-live="polite"></div>
+<details><summary>怎麼找出缺報門市？</summary>
+<p>先用當日應報門市清單，逐店比對當天收到的檔案。沒有配對的列入追蹤，配到多筆的核對內容。若同店同日金額不同，先查版本與更正紀錄，不能直接刪掉其中一筆。</p>
+<p>資料未齊時，我會註明已回報範圍，先比較兩天都有回報的同一批門市，補齊後再重算全體。缺報和零營業額要分開處理。</p></details>
+</div>
+<script>
+(()=>{
+ const panel=document.getElementById('dailyLab'),keys=panel.querySelectorAll('button');
+ const stores=Array.from({length:7000},(_,i)=>i+1);
+ function collect(i){
+ const files=stores.slice(0,[6970,6990,7000][i]).concat(stores.slice(0,10));
+ const ids=new Set(files),missing=stores.filter(n=>!ids.has(n));
+ const coverage=(100*ids.size/stores.length).toFixed(2);
+ keys.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ panel.querySelector('.dayNumbers').innerHTML=[['收到檔案',files.length],['多收筆數',files.length-ids.size],['已報門市',ids.size],['缺報門市',missing.length]].map(([k,v])=>'<div>'+k+'<strong>'+v.toLocaleString('zh-TW')+'</strong></div>').join('');
+ panel.querySelector('.dayStatus').textContent='涵蓋率 '+coverage+'%　'+(missing.length?(i?'剛好收到 7,000 筆，仍有 10 間沒交。':'收到 6,980 筆，扣掉 10 筆重送，實際還缺 30 間。')+'追蹤門市 S'+missing[0]+' 至 S7000，日報暫列未齊。':'所有門市已回報。排除 10 筆相同的重送紀錄，再核對金額。');
+ }
+ keys.forEach((b,i)=>b.onclick=()=>collect(i));collect(0);
+})();
+</script>
+<h3>02　三筆交易，怎麼會多算 300 元？</h3>
 <p>一位會員在 6 月升等，會員表保留了兩個版本。試著切換串接方式，看看哪幾筆交易被算了兩次。</p>
 <div class="rxCard">
 <div class="rxKeys"><button type="button" aria-pressed="false">原始交易</button><button type="button" aria-pressed="true">只比會員編號</button><button type="button" aria-pressed="false">再核對有效日期</button></div>
@@ -223,7 +249,9 @@ LEFT JOIN member_history AS m
  AND t.sale_date &gt;= m.valid_from
  AND (m.valid_to IS NULL OR t.sale_date &lt; m.valid_to)</pre>
 <p>有效期間包含起日，不含迄日。串接後再檢查每個交易編號是否只出現一次，以及總額是否和原始交易一致。如果同一會員的有效期間重疊，就要回頭檢查歷程資料。</p></details>
-</div></section>
+</div>
+<div class="rxFoot"><div><strong>實作筆記</strong><p>我從營運情境出發，先推算筆數與金額，再用結果檢查串接邏輯。程式由 AI 協助撰寫，網頁以 JavaScript 模擬，下方附上可獨立執行的 SQLite 範例。</p></div>
+<a class="btn" download="retail-checks.sql" href="data:text/plain;charset=utf-8,--%20SQLite%20%C2%B7%20Retail%20lab%20%2F%20%E6%A8%A1%E6%93%AC%E8%B3%87%E6%96%99%E3%80%82%E6%AF%8F%E5%80%8B%E6%9F%A5%E8%A9%A2%E5%9D%87%E5%8F%AF%E7%8D%A8%E7%AB%8B%E5%9F%B7%E8%A1%8C%E3%80%82%0A--%20%E6%AF%8F%E5%AE%B6%E9%96%80%E5%B8%82%E6%AF%8F%E5%A4%A9%E6%87%89%E5%82%B3%E4%B8%80%E7%AD%86%EF%BC%8C%E9%87%8D%E9%80%81%E5%85%A7%E5%AE%B9%E7%9B%B8%E5%90%8C%E3%80%82%E5%8F%8D%E6%9F%A5%E7%BC%BA%E5%A0%B1%E9%96%80%E5%B8%82%E3%80%82%0AWITH%20RECURSIVE%20stores(id)%20AS%20(%0A%20%20SELECT%201%20UNION%20ALL%20SELECT%20id%2B1%20FROM%20stores%20WHERE%20id%3C7000%0A)%2C%20reports%20AS%20(%0A%20%20SELECT%20id%20FROM%20stores%20WHERE%20id%3C%3D6970%0A%20%20UNION%20ALL%20SELECT%20id%20FROM%20stores%20WHERE%20id%3C%3D10%0A)%2C%20counts%20AS%20(%0A%20%20SELECT%20s.id%2C%20COUNT(r.id)%20AS%20n%0A%20%20FROM%20stores%20s%20LEFT%20JOIN%20reports%20r%20ON%20s.id%3Dr.id%0A%20%20GROUP%20BY%20s.id%0A)%0ASELECT%20COUNT(*)%20AS%20expected%2C%20SUM(n)%20AS%20received%2C%0A%20%20SUM(CASE%20WHEN%20n%3E0%20THEN%201%20ELSE%200%20END)%20AS%20reporting_stores%2C%0A%20%20SUM(CASE%20WHEN%20n%3E1%20THEN%20n-1%20ELSE%200%20END)%20AS%20extra_rows%2C%0A%20%20SUM(CASE%20WHEN%20n%3D0%20THEN%201%20ELSE%200%20END)%20AS%20missing_stores%0AFROM%20counts%3B%0A%0A--%20%E9%80%90%E7%AD%86%E6%AF%94%E5%B0%8D%EF%BC%8C%E4%BF%9D%E7%95%99%E9%9D%9E%E6%9C%83%E5%93%A1%E4%BA%A4%E6%98%93%E3%80%82valid_to%20%E4%B8%8D%E5%90%AB%E7%95%B6%E6%97%A5%E3%80%82%0AWITH%20transactions(sale_id%2Csale_date%2Cmember_id%2Camount)%20AS%20(%0A%20%20VALUES%20('T01'%2C'2026-05-31'%2C'M01'%2C100)%2C%0A%20%20%20%20%20%20%20%20%20('T02'%2C'2026-06-01'%2C'M01'%2C200)%2C%0A%20%20%20%20%20%20%20%20%20('T03'%2C'2026-06-02'%2CNULL%2C50)%0A)%2C%20member_history(member_id%2Ctier%2Cvalid_from%2Cvalid_to)%20AS%20(%0A%20%20VALUES%20('M01'%2C'%E4%B8%80%E8%88%AC'%2C'2026-01-01'%2C'2026-06-01')%2C%0A%20%20%20%20%20%20%20%20%20('M01'%2C'%E9%87%91%E5%8D%A1'%2C'2026-06-01'%2CNULL)%0A)%2C%20naive%20AS%20(%0A%20%20SELECT%20t.*%20FROM%20transactions%20t%0A%20%20LEFT%20JOIN%20member_history%20m%20ON%20t.member_id%3Dm.member_id%0A)%2C%20checked%20AS%20(%0A%20%20SELECT%20t.*%2Cm.tier%20FROM%20transactions%20t%0A%20%20LEFT%20JOIN%20member_history%20m%20ON%20t.member_id%3Dm.member_id%0A%20%20%20AND%20t.sale_date%3E%3Dm.valid_from%0A%20%20%20AND%20(m.valid_to%20IS%20NULL%20OR%20t.sale_date%3Cm.valid_to)%0A)%0ASELECT%20'%E5%8E%9F%E5%A7%8B'%20AS%20step%2C%20COUNT(*)%20AS%20rows_n%2C%20SUM(amount)%20AS%20revenue%20FROM%20transactions%0AUNION%20ALL%20SELECT%20'%E5%8F%AA%E6%AF%94%E7%B7%A8%E8%99%9F'%2CCOUNT(*)%2CSUM(amount)%20FROM%20naive%0AUNION%20ALL%20SELECT%20'%E6%A0%B8%E5%B0%8D%E6%97%A5%E6%9C%9F'%2CCOUNT(*)%2CSUM(amount)%20FROM%20checked%3B">下載 SQL 與範例資料</a></div></section>
 <script>
 (()=>{
  const el=document.getElementById('retail'),keys=el.querySelectorAll('button');
@@ -279,7 +307,7 @@ const about=document.querySelector('#about > .contact-box');if(about){const shel
 function header(id,label,title,desc,file){const s=document.getElementById(id);if(!s)return;const h=document.createElement('div');h.className='studio-pagehead'+(id==='thesis-sheet'?' studio-thesis-head':'');const t=document.createElement('div');const e=document.createElement('div');e.className='eyebrow';e.textContent=label;const hd=document.createElement('h2');hd.textContent=title;const p=document.createElement('p');p.textContent=desc;t.append(e,hd,p);h.append(t,asset(file));s.prepend(h)}
 header('work','02 / THE PROJECT LAB','把想法做成作品','從需求分析、AI 協作到系統驗證，每個案例都是一次把想法落地的實驗。','jacy-banner.webp');
 header('thesis-sheet','01 / RESEARCH JOURNAL','從研究出發，讓技術可被驗證','碩士論文摘要、研究導讀與互動實驗，探索智能合約、資料視覺化與系統驗證。','jacy-workspace.webp');
-function theme(t){if(/阿林|人格|紀念/.test(t))return ['MEMORY & AI','rose','slide-01.webp'];if(/AI|人工智慧|對話/i.test(t))return ['AI APPLICATION','purple','jacy-icon-chat.webp'];if(/Python|Selenium|自動化|GAS|Apps Script/i.test(t))return ['AUTOMATION','green','jacy-icon-code.webp'];if(/專案|OMO|系統|流程/.test(t))return ['SYSTEM DESIGN','sand','jacy-icon-flow.webp'];return ['CREATIVE LAB','rose','jacy-icon-check.webp']}
+function theme(t){if(t.includes('零售日報'))return ['RETAIL DATA','green','jacy-icon-flow.webp'];if(/阿林|人格|紀念/.test(t))return ['MEMORY & AI','rose','slide-01.webp'];if(/AI|人工智慧|對話/i.test(t))return ['AI APPLICATION','purple','jacy-icon-chat.webp'];if(/Python|Selenium|自動化|GAS|Apps Script/i.test(t))return ['AUTOMATION','green','jacy-icon-code.webp'];if(/專案|OMO|系統|流程/.test(t))return ['SYSTEM DESIGN','sand','jacy-icon-flow.webp'];return ['CREATIVE LAB','rose','jacy-icon-check.webp']}
 function cover(t,detail=false){const [label,tone,file]=theme(t);const d=document.createElement('div');d.className='studio-cover';d.dataset.tone=tone;const txt=document.createElement('span');txt.textContent=label;if(file==='slide-01.webp'&&!detail){d.classList.add('has-slide');d.append(asset(file,'從思念開始的機器人：作品封面'))}else{d.append(txt,asset(file==='slide-01.webp'?'jacy-icon-chat.webp':file))}return d}
 const work=document.getElementById('work');function decorate(){work?.querySelectorAll('.project').forEach(p=>{if(p.querySelector(':scope > .studio-cover'))return;const t=p.querySelector('h3')?.textContent;if(t)p.prepend(cover(t))})}if(work){decorate();new MutationObserver(decorate).observe(work,{childList:true,subtree:true})}
 const detail=document.getElementById('detailbody');function decorateDetail(){if(!detail||detail.querySelector(':scope > .studio-cover'))return;const t=detail.querySelector(':scope > h2')?.textContent;if(t)detail.prepend(cover(t,true))}if(detail)new MutationObserver(decorateDetail).observe(detail,{childList:true});
